@@ -80,6 +80,10 @@ export default function App() {
           <h1>Conversational Data Analyst</h1>
           <p>Ask questions across your banking data</p>
         </div>
+        <div className="profile" aria-label="Signed in as Sana Khan">
+          <div className="profile-avatar" aria-hidden="true">SK</div>
+          <span>Sana Khan</span>
+        </div>
       </header>
 
       <section className="chat" aria-live="polite">
